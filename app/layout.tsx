@@ -1,0 +1,4 @@
+import type{Metadata}from"next";import"./globals.css";
+const siteUrl="https://dsp25scm14k.github.io/_dev_MorganStanley_FirmMarketRiskTechLeadEngineer";
+export const metadata:Metadata={metadataBase:new URL(siteUrl),title:"Dev Kumar | Firm Market Risk Technology Lead",description:"Lead engineer building high-performance market-risk platforms with Core Java, Spark, Snowflake, and hybrid cloud.",openGraph:{title:"Dev Kumar | Risk, calculated.",description:"Core Java · Distributed Systems · Market Risk",url:siteUrl,siteName:"Dev Kumar — Risk Systems / 01",images:[{url:"/risk-platform.png",width:1536,height:1024,alt:"Enterprise market risk computation platform"}],type:"website"},icons:{icon:`${siteUrl}/favicon.svg`}};
+export default function RootLayout({children}:Readonly<{children:React.ReactNode}>){return <html lang="en"><body>{children}</body></html>}
